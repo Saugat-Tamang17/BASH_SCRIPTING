@@ -8,3 +8,8 @@ ip link show eth0
 sudo ifconfig eth0 down
 sudo ifconfig eth0 hw ether 00:11:22:33:44:55
 sudo ifconfig eth0 up
+
+#now bringing it back up again
+sudo ip link set dev eth0 down
+sudo ip link set dev eth0 00:11:22:33:44:55
+sudo ip link set dev eth0 up
