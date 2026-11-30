@@ -1,0 +1,17 @@
+"How many usable host addresses does 255.255.0.0 allow, compared with 255.255.255.0? Show the calculation."
+
+for the 255.255.0.0 
+that would be 255.255.0.0 => 11111111.11111111.00000000.00000000
+the usable host address are given by :
+
+   usable host = 2 ^h - 2 
+   where h = no. of number of host bits and 2 means 1 is for network id and another one is for broadcast address 
+
+  then , in the 255.255.0.0
+  no of usable host ( no. of 0 octets if expanded)=16
+
+  then , usable host = 2^16 -2 = 65534 host address usable 
+
+  now for the 255.255.255.0 ( meaning only last octet is 0 ) i.e h =8 bits 
+  then, 
+       2^h-2 => 2^8 -2 =254 usable host 
