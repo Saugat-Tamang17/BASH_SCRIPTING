@@ -2,3 +2,9 @@
 
 #recording the original MAC address of the device
 ip link show eth0
+
+#bring the virtual interface down ,a nd apply the spoofed mac and bring the interface back up 
+
+sudo ifconfig eth0 down
+sudo ifconfig eth0 hw ether 00:11:22:33:44:55
+sudo ifconfig eth0 up
