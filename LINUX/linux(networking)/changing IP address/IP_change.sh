@@ -4,4 +4,7 @@
 ifconfig eth0
 
 #change the ip address now ( requires the sudo )
-sudo ipconfig eth0 192.168.1.1
+sudo ifconfig eth0 192.168.1.1
+
+#check the ip address for checking the change
+ifconfig eth0
