@@ -13,3 +13,6 @@ sudo ifconfig eth0 up
 sudo ip link set dev eth0 down
 sudo ip link set dev eth0 00:11:22:33:44:55
 sudo ip link set dev eth0 up
+
+#verifying the change now 
+ip link show eth0
