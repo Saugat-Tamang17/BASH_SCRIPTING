@@ -2,7 +2,7 @@
 
 
 #backing up the important linux configuration files before editing the config file of linux 
-cp /etc/resolve.conf ~/resolve.conf.bak
+cp /etc/resolv.conf ~/resolv.conf.bak
 cp /etc/hosts ~/hosts.bak
 sudo nano /etc/wsl.conf
 
@@ -15,3 +15,8 @@ sudo nano /etc/wsl.conf
 
 #restarting the wsl 
 wsl.exe --shutdown
+
+#replacing the auto link with a real file and adding google dns ( 8.8.8.8)
+sudo rm -f /etc/resolv.conf
+sudo cp ~/resolv.conf.bak /etc/resolv.conf
+echo "nameserver 8.8.8.8 " | sudo tee -a /etc/resolv.conf
