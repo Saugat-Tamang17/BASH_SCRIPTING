@@ -20,3 +20,7 @@ wsl.exe --shutdown
 sudo rm -f /etc/resolv.conf
 sudo cp ~/resolv.conf.bak /etc/resolv.conf
 echo "nameserver 8.8.8.8 " | sudo tee -a /etc/resolv.conf
+
+#show the file and running the dig test for the verification now 
+cat /etc/resolv.conf
+dig example.com
