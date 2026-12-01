@@ -27,3 +27,57 @@ github.com.             1855    IN      NS      dns2.p08.nsone.net.
 ;; SERVER: 10.255.255.254#53(10.255.255.254) (UDP)
 ;; WHEN: Tue Dec 01 15:31:35 UTC 2026
 ;; MSG SIZE  rcvd: 262
+
+2. dig ns-1283.awsdns-32.org. a
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> ns-1283.awsdns-32.org. a
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 58688
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;ns-1283.awsdns-32.org.         IN      A
+
+;; ANSWER SECTION:
+ns-1283.awsdns-32.org.  78048   IN      A       205.251.197.3
+
+;; Query time: 9 msec
+;; SERVER: 10.255.255.254#53(10.255.255.254) (UDP)
+;; WHEN: Tue Dec 01 15:35:40 UTC 2026
+;; MSG SIZE  rcvd: 66
+
+
+
+# time for some other queries and answers : 
+
+1.  Query the nameservers of your favorite domain, then find one nameserver's IP with dig <nameserver> a. Explain each output section you see.
+
+well i am doing the digging of the github.com domain 
+
+so i. header
+=>shows the metadata about the query 
+status is the most important part to look there , 
+noerror = lookup succedded
+nxdomain = domain doesnt exist
+and other flags are also imp ig
+
+
+ii. opt PSEUDOSECTION: 
+Shows modern DNS extension settings (EDNS), such as the maximum UDP packet size your client can accept (usually 4096 or 1232 bytes).
+
+ii. questino section :
+Echoes back exactly what you asked the DNS server so you can verify your query—for example, ;github.com. IN NS means "Look up the Internet (IN) Name Server (NS) record for github.com."
+
+iv. answer section :
+ns-1283.awsdns-32.org. — The hostname of the AWS Route 53 nameserver you queried. (The trailing dot . represents the root of the DNS tree.)
+
+78048 — The TTL (Time to Live) in seconds (~21.6 hours), which is how long your machine can cache this IP before asking the DNS server again.
+
+IN — The record class, standing for Internet.
+
+A — The record type, standing for Address (IPv4).
+
+205.251.197.3 — The actual IPv4 address of that nameserver.
