@@ -12,3 +12,6 @@ sudo nano /etc/wsl.conf
 
 #the given commands will tell linux to stop automatically generating two important networking config files 
 #wsl will auto generate /etc/resolve.conf when linux env starts and this file is responsible for dns config and /etc/hosts is generated automatically using info from windows 
+
+#restarting the wsl 
+wsl.exe --shutdown
