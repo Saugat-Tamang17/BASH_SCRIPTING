@@ -1,0 +1,1 @@
+ip a show eth0; ip route
