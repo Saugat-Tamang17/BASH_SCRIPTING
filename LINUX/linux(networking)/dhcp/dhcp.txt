@@ -1,0 +1,7 @@
+task : request a dhcp lease and paste the output . label the steps you see and explain the missing ones. 
+
+Seen: You will see repeated DHCPDISCOVER packets being sent out on eth0 (e.g., DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval ...).
+
+Missing: DHCPOFFER, DHCPREQUEST, and DHCPACK are missing.
+
+Explanation: Because WSL operates in NAT mode behind a Windows-managed virtual switch (Hyper-V), Windows assigns the IP configuration directly to the Linux kernel at startup rather than running a standard DHCP server on the virtual bridge. When dhclient broadcasts DHCPDISCOVER, no DHCP daemon answers, causing the client to time out after 30 seconds. (Note: If you happen to be running WSL in mirrored networking mode, you may actually see all four DORA steps succeed).
