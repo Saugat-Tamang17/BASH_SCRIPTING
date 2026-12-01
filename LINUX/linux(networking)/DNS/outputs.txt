@@ -1,0 +1,29 @@
+outputs for the command 
+
+1. dig github.com ns:
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> github.com ns
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 34153
+;; flags: qr rd ra; QUERY: 1, ANSWER: 8, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;github.com.                    IN      NS
+
+;; ANSWER SECTION:
+github.com.             1855    IN      NS      dns3.p08.nsone.net.
+github.com.             1855    IN      NS      dns4.p08.nsone.net.
+github.com.             1855    IN      NS      ns-1283.awsdns-32.org.
+github.com.             1855    IN      NS      ns-1707.awsdns-21.co.uk.
+github.com.             1855    IN      NS      ns-421.awsdns-52.com.
+github.com.             1855    IN      NS      ns-520.awsdns-01.net.
+github.com.             1855    IN      NS      dns1.p08.nsone.net.
+github.com.             1855    IN      NS      dns2.p08.nsone.net.
+
+;; Query time: 20 msec
+;; SERVER: 10.255.255.254#53(10.255.255.254) (UDP)
+;; WHEN: Tue Dec 01 15:31:35 UTC 2026
+;; MSG SIZE  rcvd: 262
