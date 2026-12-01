@@ -16,3 +16,4 @@ sudo timeout 30 dhclient -v eth0
 ip a show eth0; ip route 
 
 #restore by restarting the wsl 
+wsl.exe --shutdown
