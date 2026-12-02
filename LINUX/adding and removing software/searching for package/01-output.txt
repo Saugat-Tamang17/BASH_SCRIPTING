@@ -1,0 +1,47 @@
+saugat@DESKTOP-MF454V4:/mnt/c/Saugat-Tamang-024BSCIT036/BASH_SCRIPTING/LINUX/adding and removing software$ sudo apt update && apt-cache search snort
+[sudo] password for saugat: 
+Hit:1 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Hit:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease    
+Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1509 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1255 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main Translation-en [322 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1727 kB]          
+Get:9 http://archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [347 kB]           
+Get:10 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2010 kB]       
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [455 kB]           
+Get:12 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [59.6 kB]               
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]        
+Get:14 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [249 kB]               
+Get:15 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1255 kB]
+Get:16 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [256 kB]
+Fetched 9713 kB in 4s (2599 kB/s)                               
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+94 packages can be upgraded. Run 'apt list --upgradable' to see them.
+fwsnort - Snort-to-iptables rule translator
+golang-github-jasonish-go-idsrules-dev - Go IDS rule parser
+ippl - IP protocols logger
+libdaq-dev - Data Acquisition library for packet I/O - development files
+libdaq2t64 - Data Acquisition library for packet I/O - shared library
+oinkmaster - Snort rules manager
+psad - Port Scan Attack Detector
+sagan - Real-time System & Event Log Monitoring System
+sagan-rules - Real-time System & Event Log Monitoring System [rules]
+snort - flexible Network Intrusion Detection System
+snort-common - flexible Network Intrusion Detection System - common files
+snort-common-libraries - flexible Network Intrusion Detection System - libraries
+snort-doc - flexible Network Intrusion Detection System - documentation
+snort-rules-default - flexible Network Intrusion Detection System - ruleset
+suricata - Next Generation Intrusion Detection and Prevention Tool
+
+
+saugat@DESKTOP-MF454V4:/mnt/c/Saugat-Tamang-024BSCIT036/BASH_SCRIPTING/LINUX/adding and removing software$ apt-cache search snort | grep -i detection
+snort - flexible Network Intrusion Detection System
+snort-common - flexible Network Intrusion Detection System - common files
+snort-common-libraries - flexible Network Intrusion Detection System - libraries
+snort-doc - flexible Network Intrusion Detection System - documentation
+snort-rules-default - flexible Network Intrusion Detection System - ruleset
+suricata - Next Generation Intrusion Detection and Prevention Tool
