@@ -1,0 +1,22 @@
+PRETTY_NAME="Ubuntu 24.04.3 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.3 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+
+
+apt 2.8.4 (amd64)
+
+git version 2.43.0
+
+software package : a bundle of program + dependencies + libraries plus the scripts that makes it easier to install or download ( FOR EG : FITGIRL REPACKS DOWNLOADING)
+
+repositary : the server responsible for the distribution of the software package. 
